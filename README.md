@@ -120,7 +120,7 @@ everything else on the port (REPL noise, tracebacks) is ignored.
 ## Notes
 
 - **The blink times can also be set on the badge itself** (OUTPUT: AUTO tile: F picks high/low, UP/DOWN
-  change it); the GUI sliders and the badge buttons edit the same two values.
+  change it; F's third stop, mode, lets DOWN go back to a steady ON); the GUI sliders and the badge buttons edit the same two values.
 - **Blink timing is only accurate from about 250 ms per phase.** The badge redraws its screen
   between updates and that blocks everything for most of each ~180 ms frame, so shorter high/low
   times are irregular and short pulses can be missed entirely. Measured on a real badge, edges
